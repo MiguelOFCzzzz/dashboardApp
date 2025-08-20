@@ -8,6 +8,11 @@ import { Component } from '@angular/core';
 })
 export class Tab1Page {
 
+
+  progress: number = 0.5; 
+
+  
+
   constructor() {}
 
 }
